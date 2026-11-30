@@ -1,0 +1,13 @@
+# Sites that refuse automated requests (checked by hand)
+^https://developers\.facebook\.com/
+^https://transparency\.meta\.com/
+^https://www\.facebook\.com/
+^https://developers\.tiktok\.com/
+^https://ads\.tiktok\.com/
+^https://support\.reddithelp\.com/
+^https://www\.reddit\.com/
+^https://ppc\.land/
+^https://www\.npmjs\.com/
+^https://console\.cloud\.google\.com/
+^https://www\.linkedin\.com/
+^https://github\.com/shivanshmehendiratta/awesome-social-media-data-apis/actions
